@@ -1,6 +1,6 @@
 cask "leafglide" do
-  version "1.1.1"
-  sha256 "60e75965e2b9b211afde324b34125f40da38025cbfb7014200eff5c1596ec1bc"
+  version "1.1.2"
+  sha256 "ff0bd6ee37d93155745b671da5d2a03efe5a661c828ce580595a332bbea30b2c"
 
   url "https://github.com/haoqiangyu/Leafglide/releases/download/v#{version}/Leafglide-#{version}-universal.dmg"
   name "Leafglide"
