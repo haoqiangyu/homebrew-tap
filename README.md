@@ -1,6 +1,6 @@
 # Leafglide for Homebrew
 
-[Leafglide](https://github.com/haoqiangyu/Leafglide) is a Markdown reader with a Finder Quick Look extension. It supports macOS 14 or later on Apple silicon and Intel Macs.
+[Leafglide](https://leafglide.app/) ([source on GitHub](https://github.com/haoqiangyu/Leafglide)) is a Markdown reader with a Finder Quick Look extension. It supports macOS 14 or later on Apple silicon and Intel Macs.
 
 ## Install
 
